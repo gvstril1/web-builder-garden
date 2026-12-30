@@ -1,4 +1,9 @@
-import type { FleetEntry } from "@/components/bess/fleet-context";
+import type { BessSystem, Snapshot } from "./types";
+
+export interface FleetEntry {
+  system: BessSystem;
+  snapshot: Snapshot;
+}
 
 export interface FleetFilters {
   q?: string;
